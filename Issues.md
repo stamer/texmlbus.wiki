@@ -1,14 +1,16 @@
-### Issues
+### Browser issues
 
 - __When I queue files, my browser window is not updated.__
-  
+
   Please use a browser that is capable to use SSE. Windows IE is not among these browsers.
+  
+### Access issues
 
 - __I cannot access the pages from other machines than the docker host.__
 
-  The system is supposed to be accessed only from localhost. Please do not change the default configuration and expose the system publicly without further access control, as others will then be able to upload files to your machine.
+  This is a feature. The system is supposed to be accessed only from *localhost*. Please do not change the default configuration and expose the system publicly without further access control, as others will then be able to upload files to your machine.
 
-### Typical issues using docker ###
+### Docker issues ###
 
 #### docker-composer fails to build
 
@@ -53,7 +55,3 @@
   `Docker → Settings → Resources` 
 
   Increase Memory on the right side. It is worth it. If possible switch to wsl2 on Windows.
-
-  
-
-Further documentation can be found via the menu once the project is started. 

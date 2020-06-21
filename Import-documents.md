@@ -1,4 +1,4 @@
-Files can be easily imported into the system. You can either upload files via the web interface or copy files directly to a subdirectory of the *articles* folder.
+Files can be easily imported into the system. You can either upload files via the web interface or copy files directly to a subdirectory of the `articles` folder.
 
 ## Uploading files 
 

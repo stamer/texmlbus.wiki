@@ -4,4 +4,6 @@
   * [[First time usage|Using-texmlbus#first-time-usage]]
   * [[Import documents|Using-texmlbus#import-documents]]
 * [[Issues|Issues]]
-  * [[Problems with docker|Issues#problems-with-docker]]
+  * [[Browser issues|Issues#browser-issues]]
+  * [[Access issues|Issues#access-issues]]
+  * [[Docker issues|Issues#docker-issues]]

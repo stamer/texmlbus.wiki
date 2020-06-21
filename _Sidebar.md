@@ -1,5 +1,5 @@
 * [[Home]]
   * [[Getting started|Home#getting-started]]
-* [[Using texmlbus|Home#using-texmlbus]]
-  * [[First time usage]]
-  * [[Import documents]]
+* [[Using texmlbus|Using-texmlbus]]
+  * [[First time usage|Using-texmlbus#first-time-usage]]
+  * [[Import documents|Using-texmlbus#import-documents]]

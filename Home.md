@@ -30,6 +30,6 @@ Install and start the app as described above.
 2. Click on <a href="https://github.com/stamer/texmlbus/wiki/images/texmlbus_create_samples.png" target="_texmlbus">__Create Sample Set__</a> in the top menu.
 3. Click on <a href="https://github.com/stamer/texmlbus/wiki/images/texmlbus_scan_samples.png" target="_texmlbus">___Scan sample set__</a> to import some sample documents
 4. Goto <a href="https://github.com/stamer/texmlbus/wiki/images/texmlbus_documents_start.png" target="_texmlbus">Documents alphabetically</a> to see the documents.
-5. Click on <a href="https://github.com/stamer/texmlbus/wiki/images/texmlbus_samples_documents.png" target="_texmlbus">__queue__</a> to convert a document.
-6. Click on <a href="https://github.com/stamer/texmlbus/wiki/images/texmlbus_samples_documents.png" target="_texmlbus">__Destfile__</a> to see the converted document.
+5. Click on <a href="https://github.com/stamer/texmlbus/wiki/images/texmlbus_sample_documents.png" target="_texmlbus">__queue__</a> to convert a document.
+6. Click on <a href="https://github.com/stamer/texmlbus/wiki/images/texmlbus_sample_documents.png" target="_texmlbus">__Destfile__</a> to see the converted document.
 

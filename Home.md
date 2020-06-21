@@ -2,7 +2,7 @@
 
 Texmlbus (Tex to XML BUild System) supports the conversion process of documents written in LaTeX. Documents can not only be converted to pdf, but also to other output formats – such as markup languages like html. In particular, conversion to XML and MathML is supported via [LaTeXML](https://dlmf.nist.gov/LaTeXML/). texmlbus can schedule jobs among several workers (possibly on different hosts), extracts and analyzes the conversion process of each document and stores results in its own database. Result documents as well as statistics about the results of the build process can be easily retrieved using a web browser.
 
-<p align="center"><img src="https://github.com/stamer/texmlbus/wiki/images/texmlbus_documents.jpg" width="50%"></p>
+<p align="center"><img src="https://github.com/stamer/texmlbus/wiki/images/texmlbus_documents.png" width="50%"></p>
 
 ## Getting Started
 
@@ -27,9 +27,9 @@ Download [Docker Desktop](https://www.docker.com/products/docker-desktop) for Ma
 Install and start the app as described above.
 
 1. Goto http://localhost:8080
-2. Click on __Create Sample Set__ in the top menu.
-3. Click on __Scan sample set__ to import some sample documents
-4. Goto "Documents alphabetically" to see the documents.
-5. Click on __queue__ to convert a document.
-6. Click on __Destfile__ to see the converted document.
+2. Click on <a href="https://github.com/stamer/texmlbus/wiki/images/texmlbus_create_samples.png" target="_texmlbus">__Create Sample Set__</a> in the top menu.
+3. Click on <a href="https://github.com/stamer/texmlbus/wiki/images/texmlbus_scan_samples.png" target="_texmlbus">___Scan sample set__</a> to import some sample documents
+4. Goto <a href="https://github.com/stamer/texmlbus/wiki/images/texmlbus_documents_start.png" target="_texmlbus">Documents alphabetically</a> to see the documents.
+5. Click on <a href="https://github.com/stamer/texmlbus/wiki/images/texmlbus_samples_documents.png" target="_texmlbus">__queue__</a> to convert a document.
+6. Click on <a href="https://github.com/stamer/texmlbus/wiki/images/texmlbus_samples_documents.png" target="_texmlbus">__Destfile__</a> to see the converted document.
 

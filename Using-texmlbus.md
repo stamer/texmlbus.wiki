@@ -1,14 +1,27 @@
+## First time usage
+
+Install and start the app as described above.
+
+1. Goto http://localhost:8080
+2. Click on <a href="https://github.com/stamer/texmlbus/wiki/images/texmlbus_home.png" target="_texmlbus">__Create Sample Set__</a> in the top menu.
+2. Click on <a href="https://github.com/stamer/texmlbus/wiki/images/texmlbus_create_samples.png" target="_texmlbus">__Create Samples__</a> button.
+3. Click on <a href="https://github.com/stamer/texmlbus/wiki/images/texmlbus_scan_samples.png" target="_texmlbus">__Scan samples directory__</a> button to import some sample documents
+4. Goto <a href="https://github.com/stamer/texmlbus/wiki/images/texmlbus_documents_start.png" target="_texmlbus">Documents alphabetically</a> to see the documents.
+5. Click on <a href="https://github.com/stamer/texmlbus/wiki/images/texmlbus_sample_documents.png" target="_texmlbus">__queue__</a> to convert a document.
+6. Click on <a href="https://github.com/stamer/texmlbus/wiki/images/texmlbus_sample_documents.png" target="_texmlbus">__Destfile__</a> to see the converted document.
+
+## Importing documents
 Files can be easily imported into the system. You can either upload files via the web interface or copy files directly to a subdirectory of the `articles` folder.
 
-## Uploading files 
+### Uploading files 
 
 You can upload documents via *Import/Manage &rightarrow; Upload files*. After upload, click on "*Import*" do import the documents into the system. Either simple .tex files or zip files can be imported. Please see below how zip files should be structured.
 
-## Copying files
+### Copying files
 You can also create a subdirectory in `texmlbus/volume/articles` and copy documents there. Each article should be put in its own directory.
 After you have copied articles to the destination, please perform *Import/Manage &rightarrow; Scan directory for documents* to import the documents.
 
-## Zip file structure
+### Zip file structure
 You can either add simple .tex files or zip files. 
 
 The zip files may have the following structure:

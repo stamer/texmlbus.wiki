@@ -53,7 +53,7 @@ It is possible to run different texlive (and different LaTeXML) versions at the 
 1. cd texmlbus
 2. git submodule add -b master https://github.com/brucemiller/LaTeXML.git src/LaTeXML_edge
 3. docker-compose -f docker-compose.yml -f texmlbus-edge.yml up
-4. # This will install a second texlive distribution and a second LaTeXML installation.
+4. # This will create a container with a second texlive distribution and a second LaTeXML installation.
    # Please be patient. Later the system will startup much faster.
    # The system will continue after displaying OK: 3xxx MiB in 1xx packages. Please be patient.
    # A stage named pdf_edge will automatically be activated.

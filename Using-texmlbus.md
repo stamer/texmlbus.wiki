@@ -56,7 +56,7 @@ It is possible to run different texlive (and different LaTeXML) versions at the 
 4. # This will install a second texlive distribution and a second LaTeXML installation.
    # Please be patient. Later the system will startup much faster.
    # The system will continue after displaying OK: 3xxx MiB in 1xx packages. Please be patient.
-   # A stage name pdf_edge will automatically be activated.
+   # A stage named pdf_edge will automatically be activated.
    # Go to http://localhost:8080 or https://localhost:8443
 5. # press Ctrl-C to stop the system.
 ```

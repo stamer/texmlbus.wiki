@@ -13,7 +13,7 @@ Install and start the app as described above.
 ## Importing documents
 Files can be easily imported into the system. You can either upload files via the web interface or copy files directly to a subdirectory of the `articles` folder.
 
-### Uploading files 
+### Uploading files
 
 You can upload documents via *Import/Manage &rightarrow; Upload files*. After upload, click on "*Import*" do import the documents into the system. Either simple .tex files or zip files can be imported. Please see below how zip files should be structured.
 
@@ -22,7 +22,7 @@ You can also create a subdirectory in `texmlbus/volume/articles` and copy docume
 After you have copied articles to the destination, please perform *Import/Manage &rightarrow; Scan directory for documents* to import the documents.
 
 ### Zip file structure
-You can either add simple .tex files or zip files. 
+You can either add simple .tex files or zip files.
 
 The zip files may have the following structure:
 
@@ -43,4 +43,20 @@ The zip files may have the following structure:
         article2
             main.tex
             image.png
+```
+
+## Run edge configuration (texlive-2019 and texlive-2020)
+
+It is possible to run different texlive (and different LaTeXML) versions at the same time. This helps you to compare differences between versions or detect compatibility problems. As it is not the default configuration, you have to explicitly add another LaTeXML branch manually.
+
+```
+1. cd texmlbus
+2. git submodule add -b master https://github.com/brucemiller/LaTeXML.git src/LaTeXML_edge
+3. docker-compose -f docker-compose.yml -f texmlbus-edge.yml up
+4. # This will install a second texlive distribution and a second LaTeXML installation.
+   # Please be patient. Later the system will startup much faster.
+   # The system will continue after displaying OK: 3xxx MiB in 1xx packages. Please be patient.
+   # A stage name pdf_edge will automatically be activated.
+   # Go to http://localhost:8080 or https://localhost:8443
+5. # press Ctrl-C to stop the system.
 ```

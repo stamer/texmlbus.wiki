@@ -3,6 +3,7 @@
 * [[Using texmlbus|Using-texmlbus]]
   * [[First time usage|Using-texmlbus#first-time-usage]]
   * [[Import documents|Using-texmlbus#import-documents]]
+  * [[Run edge_worker|Using-texmlbus#Run-edge-configuration-(texlive-2019-and-texlive-2020)]]
 * [[Issues|Issues]]
   * [[Browser issues|Issues#browser-issues]]
   * [[Access issues|Issues#access-issues]]

@@ -2,7 +2,7 @@
 
 - __When I queue files, my browser window is not updated.__
 
-  Please use a browser that is capable to use SSE. Windows IE is not among these browsers.
+  If you have restarted containers, please reload the page. Otherwise, please use a browser (e.g. Chrome, Firefox) that is capable to use SSE. Windows IE is not among these browsers.
   
 ### Access issues
 

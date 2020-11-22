@@ -20,22 +20,12 @@
     ERROR: Service 'latexml' failed to build: ADD failed: stat /var/lib/docker/tmp/docker-builder406273412/bin: 
     no such file or directory
     ```
-    You have not used the `--recursive` option, when you cloned the repository. Please run
+    The system includes LaTeXML as a submodule. You have not used the `--recursive` option, when you cloned the repository, therefore the submodule is missing. Please run
     `git submodule update --init --recursive` and start `docker-compose up` again. 
     
 
-#### Windows
-- On Windows try to use wsl2. It is faster and provides all the memory of the host machine. 
-  If you use wsl2 and receive an error message like this 
-  ```
-  docker.credentials.errors.InitializationError: docker-credential-desktop.exe not installed or 
-  not available in PATH [399] Failed to execute script docker-compose
-  ```
-  when using `docker-compose up`, do
-  ```bash
-    echo 'export PATH=$PATH:"/mnt/c/Program Files/Docker/Docker/resources/bin"' >> $HOME/.bashrc 
-  ```
-  inside the wsl console. Exit wsl and enter the wsl console again.
+#### Windows 10 
+- On Windows you can either use wsl1 or wsl2. If you are using wsl2, you should install git in your guest linux system and install texmlbus inside there (the path is then /home/...), otherwise file access might be slow. If you use wsl2, do not install docker or docker-compose in your guest linux system, they will be automatically made available by Docker Desktop.
 
 - __Avoid share drive questions__
   
@@ -44,9 +34,9 @@
   Add the folder `texmlbus`.
   
 - __Unable to share drive__
-  On windows you will be asked to share a drive. Please click ”Share it”. Also the windows firewall might ask you to allow a     connection.
+  On windows you will be asked to share a drive. Please click ”Share it”. Also the windows firewall might ask you to allow a connection.
 
-  If you still receive error messages like unable to share drive, then a problem might be, that SMB is not enabled on your  machine.
+  If you still receive error messages like unable to share drive, then a problem might be, that SMB is not enabled on your machine.
   To enable SMB2 on Windows 10, you need to press the Windows Key + S and start typing and click on Turn Windows features on or off. You can also search the same phrase in Start, Settings. Scroll down to SMB 1.0/CIFS File Sharing Support and check that top box.
 - __Need more memory__
   
@@ -54,4 +44,4 @@
 
   `Docker → Settings → Resources` 
 
-  Increase Memory on the right side. It is worth it. If possible switch to wsl2 on Windows.
+  Increase Memory on the right side. It is worth it. If possible, switch to wsl2 on Windows.

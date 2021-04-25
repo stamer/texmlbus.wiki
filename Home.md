@@ -22,3 +22,10 @@ Download [Docker Desktop](https://www.docker.com/products/docker-desktop) for Ma
 8. # press Ctrl-C to stop the system.
 ```
 
+## Run several workers
+
+In order to run several (here three) workers in parallel enter
+```
+docker-compose up --scale latexml_dmake=3
+```
+

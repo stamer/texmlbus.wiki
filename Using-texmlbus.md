@@ -47,11 +47,11 @@ The zip files may have the following structure:
 
 ## Run edge configuration (texlive-2019 and texlive-2020)
 
-It is possible to run different texlive (and different LaTeXML) versions at the same time. This helps you to compare differences between versions or detect compatibility problems. As it is not the default configuration, you have to explicitly add another LaTeXML branch manually.
+It is possible to run different texlive (and different LaTeXML) versions at the same time. This helps you to compare differences between versions or detect compatibility problems. As it is not the default configuration, you have to explicitly add another LaTeXML branch manually. This branch is not part of the basic installation, therefore it is just added as a normal repository, not as a submodule.
 
 ```
 1. cd texmlbus
-2. git submodule add -b master https://github.com/brucemiller/LaTeXML.git docker/LaTeXML_edge
+2. git clone https://github.com/brucemiller/LaTeXML.git docker/LaTeXML_edge
 3. docker-compose -f docker-compose.yml -f texmlbus-edge.yml up
 4. # This will create a container with a second texlive distribution and a second LaTeXML installation.
    # Please be patient. Later the system will startup much faster.

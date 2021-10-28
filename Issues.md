@@ -45,3 +45,8 @@
   `Docker → Settings → Resources` 
 
   Increase Memory on the right side. It is worth it. If possible, switch to wsl2 on Windows.
+
+- __docker compose v2 completely fails__
+   _docker compose v2 fails to build images. I see a lot of errors._
+
+   Maybe you have just updated Docker and now work with WSL2? Reboot Windows and the problem should vanish.

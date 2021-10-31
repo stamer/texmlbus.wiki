@@ -25,7 +25,7 @@
     
 
 #### Windows 10/11
-- On Windows you can either use wsl1 or wsl2. If you are using wsl2, you should install git in your guest linux system and install texmlbus inside there (the path is then /home/...), otherwise file access might be slow. If you use wsl2, do not install docker or docker-compose in your guest linux system, they will be automatically made available by Docker Desktop.
+- On Windows you can either use wsl1 or wsl2. If you are using wsl2, you should install git in your guest linux system and install texmlbus inside there (the path is then /home/...), otherwise file access might be slow. If you use wsl2, do not install docker or docker-compose in your guest linux system, they will be automatically made available by Docker Desktop. Currently you will need to disable Docker Compose V2, though.
 
 - __Avoid share drive questions__
   

@@ -24,7 +24,7 @@
     `git submodule update --init --recursive` and start `docker-compose up` again. 
     
 
-#### Windows 10 
+#### Windows 10/11
 - On Windows you can either use wsl1 or wsl2. If you are using wsl2, you should install git in your guest linux system and install texmlbus inside there (the path is then /home/...), otherwise file access might be slow. If you use wsl2, do not install docker or docker-compose in your guest linux system, they will be automatically made available by Docker Desktop.
 
 - __Avoid share drive questions__
@@ -50,4 +50,4 @@
 
    _docker compose v2 fails to build images. I see a lot of errors._
 
-   Maybe you have just updated Docker and now work with WSL2? Reboot Windows and the problem should vanish.
+   docker compose v2 has several regressions, that have not been solved yet. Please disable Docker Compose V2 in Settings->General in Docker-Desktop and restart docker and do wsl --shutdown. 

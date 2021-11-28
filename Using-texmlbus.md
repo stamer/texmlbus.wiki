@@ -45,18 +45,33 @@ The zip files may have the following structure:
             image.png
 ```
 
-## Run edge configuration (texlive-2019 and texlive-2020)
+## Run edge configuration (texlive-2019 and texlive-2021)
 
 It is possible to run different texlive (and different LaTeXML) versions at the same time. This helps you to compare differences between versions or detect compatibility problems. As it is not the default configuration, you have to explicitly add another LaTeXML branch manually. This branch is not part of the basic installation, therefore it is just added as a normal repository, not as a submodule.
 
 ```
 1. cd texmlbus
-2. git clone https://github.com/brucemiller/LaTeXML.git docker/LaTeXML_edge
-3. docker-compose -f docker-compose.yml -f texmlbus-edge.yml up
-4. # This will create a container with a second texlive distribution and a second LaTeXML installation.
+2. docker-compose -f docker-compose.yml -f texmlbus-edge.yml up
+3. # This will create a container with a second texlive distribution and a second LaTeXML installation.
    # Please be patient. Later the system will startup much faster.
    # The system will continue after displaying OK: 3xxx MiB in 1xx packages. Please be patient.
    # A stage named pdf_edge will automatically be activated.
    # Go to http://localhost:8080 or https://localhost:8443
-5. # press Ctrl-C to stop the system.
+4. # press Ctrl-C to stop the system.
 ```
+
+f you would like to use wdge and develop with latexml, you can also build the images yourself and update the images after changes.
+
+```
+1. cd texmlbus
+2. git clone https://github.com/brucemiller/LaTeXML.git docker/LaTeXML_edge
+4. docker-compose -f docker-compose.yml -f docker-compose-build.yml \\
+   -f texmlbus-edge.yml -f texmlbus-edge-build.yml build
+   # Please be patient.
+5. docker-compose -f docker-compose.yml -f docker-compose-build.yml \\
+   -f texmlbus-edge.yml -f texmlbus-edge-build.yml up
+6. # Go to http://localhost:8080 or https://localhost:8443
+7. # press Ctrl-C to stop the system.
+```
+
+## 

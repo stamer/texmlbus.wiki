@@ -60,7 +60,7 @@ It is possible to run different texlive (and different LaTeXML) versions at the 
 4. # press Ctrl-C to stop the system.
 ```
 
-f you would like to use wdge and develop with latexml, you can also build the images yourself and update the images after changes.
+If you would like to use edge and develop with latexml, you can also build the images yourself and update the images after changes.
 
 ```
 1. cd texmlbus

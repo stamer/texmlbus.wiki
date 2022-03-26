@@ -74,4 +74,13 @@ If you would like to use edge and develop with latexml, you can also build the i
 7. # press Ctrl-C to stop the system.
 ```
 
-## 
+## Updating latexml
+
+You can update latexml on your own. 
+
+1. cd docker/LaTeXML
+2. git pull
+3. cd ../..
+4. docker-compose -f docker-compose.yml -f docker-compose-build.yml build
+5. # or ./build-images.sh (if using docker compose v2)
+
